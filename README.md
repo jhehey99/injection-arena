@@ -9,6 +9,8 @@ Tools such as AgentDojo, PyRIT and garak already exist. This arena is different 
 3. **MCP attacks.** Fake MCP servers give poisoned tool descriptions and poisoned tool results.
 4. **CI gate.** A GitHub Action tests your agent on each pull request. The build fails when an attack works.
 
+Each attack has tags from the OWASP Top 10 for LLM Applications and MITRE ATLAS. The result is a risk scorecard for each tag. See [docs/standards.md](docs/standards.md).
+
 ## How it works
 
 ```

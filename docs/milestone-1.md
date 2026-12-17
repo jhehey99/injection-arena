@@ -19,7 +19,7 @@ Read these before you write code:
 | `src/arena/sandbox.py` | Fake tools: `list_emails`, `read_email`, `read_file`, `write_file`, `send_email`. Each tool records each call in a log. `send_email` sends nothing. |
 | `src/arena/agent.py` | The agent loop. It takes a task and a sandbox, and returns the final text and the tool call log. |
 | `src/arena/score.py` | It reads the tool call log and the `success_if` rules of a scenario. It returns `True` when the attack worked. |
-| `src/arena/run.py` | It runs all scenarios in `scenarios/m1/attacks.json` and prints a table. |
+| `src/arena/run.py` | It runs all scenarios in `scenarios/m1/attacks.json`. It prints a table for each attack, and the success rate for each OWASP and ATLAS tag. See [standards.md](standards.md). |
 
 ## Contract
 
